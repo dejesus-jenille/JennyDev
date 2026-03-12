@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="100dp"
+    android:viewportWidth="360"
+    android:viewportHeight="100">
+
+    <!-- Zigzag top edge wave rising from bottom -->
+    <path
+        android:fillColor="#C24D00"
+        android:pathData="M 0,20 L 18,0 L 36,20 L 54,0 L 72,20 L 90,0 L 108,20 L 126,0 L 144,20 L 162,0 L 180,20 L 198,0 L 216,20 L 234,0 L 252,20 L 270,0 L 288,20 L 306,0 L 324,20 L 342,0 L 360,20 L 360,100 L 0,100 Z"/>
+</vector>
+

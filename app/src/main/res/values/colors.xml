@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Primary Orange Palette -->
+    <color name="violet">#EA6000</color>
+    <color name="violet_dark">#C24D00</color>
+    <color name="violet_deep">#9A3A00</color>
+    <color name="violet_light">#FFB347</color>
+    <color name="violet_soft">#FFF3E0</color>
+
+    <color name="rose">#FF6B00</color>
+    <color name="rose_dark">#E65100</color>
+    <color name="rose_light">#FF8C42</color>
+    <color name="rose_soft">#FFE0B2</color>
+
+    <color name="blush">#FFCC80</color>
+    <color name="blush_soft">#FFF8E1</color>
+
+    <!-- Surface & Background -->
+    <color name="background">#FFFBF5</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_elevated">#FFF3E0</color>
+
+    <!-- Text -->
+    <color name="text_primary">#3E1F00</color>
+    <color name="text_secondary">#7A4A1E</color>
+    <color name="text_hint">#BF8040</color>
+    <color name="text_on_violet">#FFFFFF</color>
+    <color name="text_on_rose">#FFFFFF</color>
+
+    <!-- Utility -->
+    <color name="divider">#FFE0B2</color>
+    <color name="border">#FFCC80</color>
+    <color name="shadow">#EA6000</color>
+    <color name="overlay">#3E1F00</color>
+
+    <!-- Status -->
+    <color name="success">#10B981</color>
+    <color name="error">#F43F5E</color>
+    <color name="warning">#F59E0B</color>
+</resources>

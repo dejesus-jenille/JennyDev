@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DeJesusMobile</string>
+
+    <!-- App -->
+    <string name="austria_zarah">DE JESUS JENNY</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard">Dashboard</string>
+    <string name="quick_access">QUICK ACCESS</string>
+    <string name="features_active">3 features active</string>
+    <string name="avatar_initial">DJ</string>
+    <string name="avatar_course">BSIT</string>
+    <string name="footer_text">De Jesus Jenny · Mobile Dev</string>
+
+    <!-- Cards -->
+    <string name="gwa_calculator">GWA Calculator</string>
+    <string name="gwa_card_desc">Compute your General Weighted Average</string>
+    <string name="gwa_system">Prelim · Midterm · Pre-Final · Finals</string>
+    <string name="featured">FEATURED</string>
+
+    <string name="sign_up">Sign Up</string>
+    <string name="sign_up_desc">Create a new account</string>
+
+    <string name="lifecycle_demo">Lifecycle Demo</string>
+    <string name="lifecycle_desc">Activity lifecycle events</string>
+
+    <!-- GWA -->
+    <string name="enter_grades">ENTER GRADES</string>
+    <string name="label_prelim">Prelim</string>
+    <string name="label_midterm">Midterm</string>
+    <string name="label_prefinal">Pre-Final</string>
+    <string name="label_finals">Finals</string>
+    <string name="weight_20">20%</string>
+    <string name="weight_40">40%</string>
+    <string name="hint_prelim">e.g. 85</string>
+    <string name="hint_midterm">e.g. 88</string>
+    <string name="hint_prefinal">e.g. 90</string>
+    <string name="hint_finals">e.g. 92</string>
+    <string name="compute_gwa">Compute GWA</string>
+    <string name="result_label">RESULT</string>
+    <string name="result_hint">—</string>
+    <string name="general_weighted_average">General Weighted Average</string>
+
+    <!-- Sign Up -->
+    <string name="create_account">Create Account</string>
+    <string name="sign_up_subtitle">Fill in the details below to get started</string>
+    <string name="label_first_name">FIRST NAME</string>
+    <string name="label_last_name">LAST NAME</string>
+    <string name="label_email">EMAIL ADDRESS</string>
+    <string name="label_password">PASSWORD</string>
+    <string name="label_confirm">CONFIRM PASSWORD</string>
+    <string name="hint_first_name">First name</string>
+    <string name="hint_last_name">Last name</string>
+    <string name="hint_email">you@email.com</string>
+    <string name="hint_password">••••••••</string>
+    <string name="hint_confirm">••••••••</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="sign_in">Sign In</string>
+    <string name="show_password">Show password</string>
+    <string name="show_confirm_password">Show confirm password</string>
+
+    <!-- Welcome -->
+    <string name="check_mark">+</string>
+    <string name="welcome_title">Welcome, De Jesus Jenny!</string>
+    <string name="welcome_body">Your account has been created successfully. You can now access all features from the dashboard.</string>
+    <string name="go_home">Go to Dashboard</string>
+
+    <!-- Lifecycle -->
+    <string name="lifecycle_events_label">LIFECYCLE EVENTS</string>
+    <string name="event_on_create">onCreate()</string>
+    <string name="event_on_create_desc">Initialized</string>
+    <string name="event_on_start">onStart()</string>
+    <string name="event_on_start_desc">Visible</string>
+    <string name="event_on_resume">onResume()</string>
+    <string name="event_on_resume_desc">Foreground</string>
+    <string name="event_on_pause">onPause()</string>
+    <string name="event_on_pause_desc">Partially hidden</string>
+    <string name="event_on_stop">onStop()</string>
+    <string name="event_on_stop_desc">Hidden</string>
+    <string name="event_on_restart">onRestart()</string>
+    <string name="event_on_restart_desc">Resuming</string>
+    <string name="event_on_destroy">onDestroy()</string>
+    <string name="event_on_destroy_desc">Terminated</string>
+
+    <!-- Toast -->
+    <string name="toast_icon">⚡</string>
+    <string name="toast_lifecycle_title">LIFECYCLE</string>
+
+    <!-- GWA Remarks -->
+    <string name="fill_all_fields">Please fill in all fields.</string>
+    <string name="remark_passed">PASSED</string>
+    <string name="remark_failed">FAILED</string>
+    <string name="invalid_input">Invalid input. Please enter values between 0 and 100.</string>
+
+    <!-- Welcome with name -->
+    <string name="welcome_title_with_name">Welcome, %s!</string>
+
+    <!-- General -->
+    <string name="back">Back</string>
+    <string name="icon_desc">Icon</string>
+    <string name="arrow_right_desc">Navigate</string>
+    <string name="welcome_de_jesus">Welcome, De Jesus!</string>
+</resources>

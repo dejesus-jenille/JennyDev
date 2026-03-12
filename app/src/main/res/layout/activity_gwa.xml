@@ -1,0 +1,396 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:orientation="vertical"
+    tools:context=".GwaActivity">
+
+    <!-- Orange Header -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="200dp">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/bg_header_wave"
+            android:scaleType="fitXY"
+            android:contentDescription="@null"/>
+
+        <!-- Back button -->
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_gravity="top|start"
+            android:layout_marginTop="44dp"
+            android:layout_marginStart="20dp"
+            android:background="@drawable/bg_avatar"
+            android:src="@drawable/ic_back"
+            android:contentDescription="@string/back"
+            android:padding="9dp"
+            app:tint="@color/text_on_violet"/>
+
+        <!-- Title centered in header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:paddingTop="44dp">
+
+            <FrameLayout
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:background="@drawable/bg_avatar"
+                android:layout_marginBottom="10dp">
+                <ImageView
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_graduation"
+                    android:contentDescription="@string/icon_desc"
+                    app:tint="@color/text_on_violet"/>
+            </FrameLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/gwa_calculator"
+                android:textColor="@color/text_on_violet"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-medium"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/gwa_system"
+                android:textColor="@color/violet_light"
+                android:textSize="12sp"
+                android:fontFamily="sans-serif"
+                android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+    </FrameLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="20dp"
+            android:paddingTop="24dp"
+            android:paddingBottom="0dp">
+
+            <!-- Result Card ON TOP -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/result_label"
+                android:textColor="@color/text_hint"
+                android:textSize="11sp"
+                android:letterSpacing="0.12"
+                android:fontFamily="sans-serif-medium"
+                android:layout_marginBottom="12dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card_violet"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="24dp"
+                android:layout_marginBottom="20dp"
+                android:minHeight="100dp">
+
+                <EditText
+                    android:id="@+id/tvGradeResult"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@null"
+                    android:hint="@string/result_hint"
+                    android:autofillHints="off"
+                    android:textColorHint="@color/violet_light"
+                    android:textColor="@color/text_on_violet"
+                    android:textSize="40sp"
+                    android:textStyle="bold"
+                    android:fontFamily="sans-serif-medium"
+                    android:gravity="center"
+                    android:focusable="false"
+                    android:cursorVisible="false"
+                    android:inputType="none"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/general_weighted_average"
+                    android:textColor="@color/violet_light"
+                    android:textSize="12sp"
+                    android:layout_marginTop="6dp"/>
+
+                <TextView
+                    android:id="@+id/tvRemark"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:textColor="@color/blush"
+                    android:textSize="13sp"
+                    android:fontFamily="sans-serif"
+                    android:gravity="center"
+                    android:layout_marginTop="8dp"/>
+
+            </LinearLayout>
+
+            <!-- Grade Inputs below result -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/enter_grades"
+                android:textColor="@color/text_hint"
+                android:textSize="11sp"
+                android:letterSpacing="0.12"
+                android:fontFamily="sans-serif-medium"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- Grade Inputs Card -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:layout_marginBottom="16dp">
+
+                <!-- Prelim -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginBottom="16dp">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:baselineAligned="false"
+                        android:layout_marginBottom="6dp">
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="@string/label_prelim"
+                            android:textColor="@color/violet_dark"
+                            android:textSize="13sp"
+                            android:fontFamily="sans-serif-medium"/>
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/weight_20"
+                            android:textColor="@color/text_on_violet"
+                            android:textSize="11sp"
+                            android:fontFamily="sans-serif-medium"
+                            android:background="@drawable/bg_icon_box_light"
+                            android:backgroundTint="@color/violet"
+                            android:paddingHorizontal="8dp"
+                            android:paddingVertical="3dp"/>
+                    </LinearLayout>
+                    <EditText
+                        android:id="@+id/etPrelim"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:background="@drawable/bg_input"
+                        android:hint="@string/hint_prelim"
+                        android:autofillHints="off"
+                        android:textColorHint="@color/text_hint"
+                        android:textColor="@color/text_primary"
+                        android:textSize="15sp"
+                        android:fontFamily="sans-serif"
+                        android:paddingHorizontal="14dp"
+                        android:inputType="numberDecimal"
+                        android:imeOptions="actionNext"
+                        android:singleLine="true"/>
+                </LinearLayout>
+
+                <!-- Midterm -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginBottom="16dp">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:baselineAligned="false"
+                        android:layout_marginBottom="6dp">
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="@string/label_midterm"
+                            android:textColor="@color/violet_dark"
+                            android:textSize="13sp"
+                            android:fontFamily="sans-serif-medium"/>
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/weight_20"
+                            android:textColor="@color/text_on_violet"
+                            android:textSize="11sp"
+                            android:fontFamily="sans-serif-medium"
+                            android:background="@drawable/bg_icon_box_light"
+                            android:backgroundTint="@color/violet"
+                            android:paddingHorizontal="8dp"
+                            android:paddingVertical="3dp"/>
+                    </LinearLayout>
+                    <EditText
+                        android:id="@+id/etMidterm"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:background="@drawable/bg_input"
+                        android:hint="@string/hint_midterm"
+                        android:autofillHints="off"
+                        android:textColorHint="@color/text_hint"
+                        android:textColor="@color/text_primary"
+                        android:textSize="15sp"
+                        android:fontFamily="sans-serif"
+                        android:paddingHorizontal="14dp"
+                        android:inputType="numberDecimal"
+                        android:imeOptions="actionNext"
+                        android:singleLine="true"/>
+                </LinearLayout>
+
+                <!-- Pre-Final -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginBottom="16dp">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:baselineAligned="false"
+                        android:layout_marginBottom="6dp">
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="@string/label_prefinal"
+                            android:textColor="@color/violet_dark"
+                            android:textSize="13sp"
+                            android:fontFamily="sans-serif-medium"/>
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/weight_20"
+                            android:textColor="@color/text_on_violet"
+                            android:textSize="11sp"
+                            android:fontFamily="sans-serif-medium"
+                            android:background="@drawable/bg_icon_box_light"
+                            android:backgroundTint="@color/violet"
+                            android:paddingHorizontal="8dp"
+                            android:paddingVertical="3dp"/>
+                    </LinearLayout>
+                    <EditText
+                        android:id="@+id/etPreFinal"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:background="@drawable/bg_input"
+                        android:hint="@string/hint_prefinal"
+                        android:autofillHints="off"
+                        android:textColorHint="@color/text_hint"
+                        android:textColor="@color/text_primary"
+                        android:textSize="15sp"
+                        android:fontFamily="sans-serif"
+                        android:paddingHorizontal="14dp"
+                        android:inputType="numberDecimal"
+                        android:imeOptions="actionNext"
+                        android:singleLine="true"/>
+                </LinearLayout>
+
+                <!-- Finals -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:baselineAligned="false"
+                        android:layout_marginBottom="6dp">
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="@string/label_finals"
+                            android:textColor="@color/violet_dark"
+                            android:textSize="13sp"
+                            android:fontFamily="sans-serif-medium"/>
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/weight_40"
+                            android:textColor="@color/text_on_violet"
+                            android:textSize="11sp"
+                            android:fontFamily="sans-serif-medium"
+                            android:background="@drawable/bg_icon_box_light"
+                            android:backgroundTint="@color/violet"
+                            android:paddingHorizontal="8dp"
+                            android:paddingVertical="3dp"/>
+                    </LinearLayout>
+                    <EditText
+                        android:id="@+id/etFinals"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:background="@drawable/bg_input"
+                        android:hint="@string/hint_finals"
+                        android:autofillHints="off"
+                        android:textColorHint="@color/text_hint"
+                        android:textColor="@color/text_primary"
+                        android:textSize="15sp"
+                        android:fontFamily="sans-serif"
+                        android:paddingHorizontal="14dp"
+                        android:inputType="numberDecimal"
+                        android:imeOptions="actionDone"
+                        android:singleLine="true"/>
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnCompute"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:background="@drawable/bg_btn_violet"
+                android:text="@string/compute_gwa"
+                android:textColor="@color/text_on_violet"
+                android:textSize="15sp"
+                android:fontFamily="sans-serif-medium"
+                android:stateListAnimator="@null"
+                android:layout_marginBottom="0dp"/>
+
+            <!-- Zigzag footer at the bottom -->
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:src="@drawable/bg_footer_wave"
+                android:scaleType="fitXY"
+                android:layout_marginTop="24dp"
+                android:contentDescription="@null"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

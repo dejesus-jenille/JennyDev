@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <!-- Outer circle -->
+    <path
+        android:fillColor="#EDE9FE"
+        android:pathData="M48,8 C25.9,8 8,25.9 8,48 C8,70.1 25.9,88 48,88 C70.1,88 88,70.1 88,48 C88,25.9 70.1,8 48,8 Z"/>
+    <!-- Checkmark -->
+    <path
+        android:fillColor="#5B21B6"
+        android:pathData="M38,56.6 L27.4,46 L24,49.4 L38,63.4 L72,29.4 L68.6,26 Z"/>
+</vector>
+
